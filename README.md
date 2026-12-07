@@ -1,0 +1,2 @@
+# mangeku
+function generative zelij 
